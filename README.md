@@ -15,6 +15,15 @@ I focus on delivering reliable software through structured test planning, functi
 - QA Documentation: Test Plans, Test Scenarios, Test Cases, RTM, Defect Reports
 - Tools: Jira, GitHub, Postman
 
+🛠️ Tools & Technologies
+
+"Manual Testing" (https://img.shields.io/badge/Manual-Testing-blue)
+"Postman" (https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman&logoColor=white)
+"Playwright" (https://img.shields.io/badge/Playwright-Automation-2EAD33?logo=playwright&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-Fundamentals-yellow?logo=javascript&logoColor=black)
+"GitHub" (https://img.shields.io/badge/GitHub-Version%20Control-black?logo=github&logoColor=white)
+"SFCC" (https://img.shields.io/badge/Salesforce-Commerce%20Cloud-00A1E0?logo=salesforce&logoColor=white)
+
 🚀 Featured Project
 
 eCommerce Website Manual & API Testing
@@ -38,18 +47,3 @@ Hands-on testing project using SauceDemo and DummyJSON.
 ---
 
 Passionate about software quality, continuous learning, and building better testing practices.
-
-<!--
-**Kishan12109/Kishan12109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
