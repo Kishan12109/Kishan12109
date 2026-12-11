@@ -39,7 +39,7 @@ Hands-on testing project using SauceDemo and DummyJSON.
 - 65 individually confirmed passing assertions.
 - API validation gaps documented.
 
-"View GitHub Project" (https://github.com/Kishan12109/ecomerce-manual-testing)
+[View GitHub Project](https://github.com/Kishan12109/ecomerce-manual-testing)
 
 🌐 Connect With Me
 
