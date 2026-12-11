@@ -15,14 +15,16 @@ I focus on delivering reliable software through structured test planning, functi
 - QA Documentation: Test Plans, Test Scenarios, Test Cases, RTM, Defect Reports
 - Tools: Jira, GitHub, Postman
 
-🛠️ Tools & Technologies
 
-"Manual Testing" (https://img.shields.io/badge/Manual-Testing-blue)
-"Postman" (https://img.shields.io/badge/Postman-API%20Testing-orange?logo=postman&logoColor=white)
-"Playwright" (https://img.shields.io/badge/Playwright-Automation-2EAD33?logo=playwright&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-Fundamentals-yellow?logo=javascript&logoColor=black)
-"GitHub" (https://img.shields.io/badge/GitHub-Version%20Control-black?logo=github&logoColor=white)
-"SFCC" (https://img.shields.io/badge/Salesforce-Commerce%20Cloud-00A1E0?logo=salesforce&logoColor=white)
+## 🛠️ Tools & Technologies
+
+![Manual Testing](https://img.shields.io/badge/Manual-Testing-blue)
+![Postman](https://img.shields.io/badge/Postman-API_Testing-orange?logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-Automation-2EAD33?logo=playwright&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Fundamentals-yellow?logo=javascript&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-Version_Control-black?logo=github&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-Commerce_Cloud-00A1E0?logo=salesforce&logoColor=white)
+
 
 🚀 Featured Project
 
